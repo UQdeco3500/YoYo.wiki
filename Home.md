@@ -4,15 +4,27 @@
 <img width="489" alt="frame 2" src="https://github.com/UQdeco3500/YoYo/assets/143578112/5ed61581-b897-4eab-b3c8-8fc862876976">
 <img width="489" alt="frame3" src="https://github.com/UQdeco3500/YoYo/assets/143578112/2867a40e-bef2-4d4a-b96a-a2ef8e4ce512">
 
-## Observation
+<img width="525" alt="截屏2023-09-20 12 25 18" src="https://github.com/UQdeco3500/YoYo/assets/143578112/cb8dbb1e-91c7-4a99-815e-07e9d03f4602">
+<img width="520" alt="截屏2023-09-20 12 26 33" src="https://github.com/UQdeco3500/YoYo/assets/143578112/daf20448-202f-4f68-a22d-2d4c907f22ad">
+<img width="524" alt="截屏2023-09-20 12 26 59" src="https://github.com/UQdeco3500/YoYo/assets/143578112/f8939980-4344-40fa-b4dd-b11ceabcb2d5">
+Main functions initially conceived:
+<img width="466" alt="截屏2023-09-20 12 27 22" src="https://github.com/UQdeco3500/YoYo/assets/143578112/a97a8a9b-fbd9-47d0-b503-1c372cdd39a2">
+<img width="459" alt="截屏2023-09-20 12 27 30" src="https://github.com/UQdeco3500/YoYo/assets/143578112/631b6cbb-4d3d-4c87-be06-9d89e8f3c269">
+
+
+## Observation 
 <img width="492" alt="observation" src="https://github.com/UQdeco3500/YoYo/assets/143578112/bd8fa070-bd03-4a88-bad5-d9a482fd1467">
 
 ## Prototype
 ![DECO3500-prototype](https://github.com/UQdeco3500/YoYo/assets/143578112/1f4dc071-c93f-4312-8001-225e25ffe572)
 
 ## Background research:
+![image](https://github.com/UQdeco3500/YoYo/assets/143578112/aec206c6-73c3-4789-a047-7f5334a4bcd1)
+
+![image](https://github.com/UQdeco3500/YoYo/assets/143578112/ce97aec1-9b6b-4ac0-9798-74a4f46414eb)
+![image](https://github.com/UQdeco3500/YoYo/assets/143578112/f9d791aa-9f6e-4768-8afb-cb3e7700ec55)
 
 ### Reference:
-![image](https://github.com/UQdeco3500/YoYo/assets/143578112/5d063a9d-7e85-4fe2-b659-bfb5cb146762)
+![image](https://github.com/UQdeco3500/YoYo/assets/143578112/8e06729d-a7ff-498b-832c-2aa5ada89f27)
 
 
