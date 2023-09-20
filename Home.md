@@ -6,8 +6,8 @@
 
 <img width="525" alt="截屏2023-09-20 12 25 18" src="https://github.com/UQdeco3500/YoYo/assets/143578112/cb8dbb1e-91c7-4a99-815e-07e9d03f4602">
 <img width="520" alt="截屏2023-09-20 12 26 33" src="https://github.com/UQdeco3500/YoYo/assets/143578112/daf20448-202f-4f68-a22d-2d4c907f22ad">
-![image](https://github.com/UQdeco3500/YoYo/assets/101916156/c437fa24-cabc-4b05-80d8-9a8a8f5bd7fa)
 
+<img width="839" alt="interview_screenshot" src="https://github.com/UQdeco3500/YoYo/assets/101916156/e0f7fe31-9f32-4b00-8f80-a48d7c3f4c87">
 
 
 Main function 
