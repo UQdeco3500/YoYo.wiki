@@ -6,33 +6,8 @@
 
 <img width="525" alt="截屏2023-09-20 12 25 18" src="https://github.com/UQdeco3500/YoYo/assets/143578112/cb8dbb1e-91c7-4a99-815e-07e9d03f4602">
 <img width="520" alt="截屏2023-09-20 12 26 33" src="https://github.com/UQdeco3500/YoYo/assets/143578112/daf20448-202f-4f68-a22d-2d4c907f22ad">
-Interview: Middle-aged People's Perception of Health and Their Expectations for a Customized Health Management APP
-Reporter: Hello, how would you assess your current health status?
+![image](https://github.com/UQdeco3500/YoYo/assets/101916156/c437fa24-cabc-4b05-80d8-9a8a8f5bd7fa)
 
-Interviewee: Hi, I'm 50 years old now. Overall, I feel my health is okay, but it's definitely not as energetic as when I was younger. I have some minor issues like backaches and sometimes discomfort in my joints.
-
-Reporter: What do you think are the most important health management concerns for middle-aged individuals?
-
-Interviewee: Firstly, the prevention and management of chronic diseases, such as hypertension and diabetes, are crucial. Next would be the care of bones and joints. Mental health is also vital, as issues with stress and anxiety need to be addressed.
-
-Reporter: There are many health management apps on the market nowadays. Do you feel they adequately serve middle-aged people?
-
-Interviewee: While some apps are indeed excellent, most of them target younger individuals or fitness enthusiasts. Many apps don't have comprehensive content tailored for the specific needs of middle-aged users like us.
-
-Reporter: So, what features would you expect in a health management app designed for middle-aged people?
-
-Interviewee:
-
-Health Profile: A feature to record and track my health data, such as blood pressure, blood sugar, and weight.
-Chronic Disease Management: Regular reminders and advice, for instance, when I need to take medication or if my blood sugar seems to be trending high.
-Professional Consultation: Access to consult doctors, nutritionists, or other experts at any time.
-Exercise Recommendations: Suggesting exercises and video tutorials suitable for middle-aged individuals.
-Dietary Advice: Offering healthy eating recommendations and recipes based on the dietary habits of middle-aged people.
-Mental Health Support: Providing mental health advice, assessments, and consultation services to help us cope with life's pressures.
-Community Feature: A platform to connect with peers, share experiences, and encourage each other.
-Reporter: Thank you very much for sharing. We hope that in the future, there will be more health management tools serving middle-aged individuals.
-
-Interviewee: Yes, I hope there will be more services tailored for our age group. After all, health is the most important thing.
 
 
 Main function 
