@@ -6,8 +6,11 @@
 
 <img width="525" alt="截屏2023-09-20 12 25 18" src="https://github.com/UQdeco3500/YoYo/assets/143578112/cb8dbb1e-91c7-4a99-815e-07e9d03f4602">
 <img width="520" alt="截屏2023-09-20 12 26 33" src="https://github.com/UQdeco3500/YoYo/assets/143578112/daf20448-202f-4f68-a22d-2d4c907f22ad">
+
+Main function 
 <img width="524" alt="截屏2023-09-20 12 26 59" src="https://github.com/UQdeco3500/YoYo/assets/143578112/f8939980-4344-40fa-b4dd-b11ceabcb2d5">
-Main functions initially conceived:
+
+User interface initially conceived:
 <img width="466" alt="截屏2023-09-20 12 27 22" src="https://github.com/UQdeco3500/YoYo/assets/143578112/a97a8a9b-fbd9-47d0-b503-1c372cdd39a2">
 <img width="459" alt="截屏2023-09-20 12 27 30" src="https://github.com/UQdeco3500/YoYo/assets/143578112/631b6cbb-4d3d-4c87-be06-9d89e8f3c269">
 
