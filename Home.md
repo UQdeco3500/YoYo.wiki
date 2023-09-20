@@ -9,3 +9,10 @@
 
 ## Prototype
 ![DECO3500-prototype](https://github.com/UQdeco3500/YoYo/assets/143578112/1f4dc071-c93f-4312-8001-225e25ffe572)
+
+## Background research:
+
+### Reference:
+![image](https://github.com/UQdeco3500/YoYo/assets/143578112/5d063a9d-7e85-4fe2-b659-bfb5cb146762)
+
+
