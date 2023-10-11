@@ -34,5 +34,8 @@ User interface initially conceived:
 ![image](https://github.com/UQdeco3500/YoYo/assets/143578112/8e06729d-a7ff-498b-832c-2aa5ada89f27)
 
 # Stand-up Two
-<img width="682" alt="截屏2023-10-11 11 05 49" src="https://github.com/UQdeco3500/YoYo/assets/143578112/71c37c93-3c06-4b20-bb62-1b036e913e84">
+
+![image](https://github.com/UQdeco3500/YoYo/assets/130886785/f5a9d5a5-0e5b-4118-97ca-0fa93403e575)
+![image](https://github.com/UQdeco3500/YoYo/assets/130886785/4d3caec2-a4e2-4893-a65a-d562e6591e38)
+![image](https://github.com/UQdeco3500/YoYo/assets/130886785/c421cdac-a12d-42dd-98db-f976442c5c74)
 
