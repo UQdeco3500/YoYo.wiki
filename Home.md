@@ -40,3 +40,10 @@ User interface initially conceived:
 ![image](https://github.com/UQdeco3500/YoYo/assets/130886785/c421cdac-a12d-42dd-98db-f976442c5c74)
 <img width="682" alt="截屏2023-10-11 11 05 49" src="https://github.com/UQdeco3500/YoYo/assets/143578112/e9056d54-34b5-4da2-8b45-0fd36b0fc604">
 
+## User Testing
+### User A
+The health tips in the app are interesting, but sometimes they don't quite fit my situation. I hope there will be more personalized options.
+
+### User B
+It would be better if I could have an online consultation with doctors regarding my health condition, I could even pay for the consultant fee.
+
