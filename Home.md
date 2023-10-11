@@ -38,6 +38,8 @@ User interface initially conceived:
 ![image](https://github.com/UQdeco3500/YoYo/assets/130886785/f5a9d5a5-0e5b-4118-97ca-0fa93403e575)
 ![image](https://github.com/UQdeco3500/YoYo/assets/130886785/4d3caec2-a4e2-4893-a65a-d562e6591e38)
 ![image](https://github.com/UQdeco3500/YoYo/assets/130886785/c421cdac-a12d-42dd-98db-f976442c5c74)
+
+I was mainly responsible for the design of the high-fidelity prototype. This time I mainly modified the social page. We hope that users can share their experiences and influence each other. Give users positive feedback. The function of making friends has also been added. Users can join corresponding forums based on their own circumstances to discuss their experiences or relieve the inner pressure caused by abnormalities in their physical condition. Because when alone in a confused state, they feel panicked. However, through other people's sharing or users sharing their own confusion, other users can provide some suggestions, which will reduce their nervousness about body changes.
 <img width="682" alt="截屏2023-10-11 11 05 49" src="https://github.com/UQdeco3500/YoYo/assets/143578112/e9056d54-34b5-4da2-8b45-0fd36b0fc604">
 Figma link:
 https://www.figma.com/file/twK711Rp8ojkd1WtZMg0NA/DECO3500-prototype?type=design&node-id=0%3A1&mode=design&t=juFCDUr31sXOCX3Y-1
