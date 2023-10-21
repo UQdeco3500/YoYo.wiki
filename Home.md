@@ -143,3 +143,7 @@ It would be better if I could have an online consultation with doctors regarding
 •	What we should do
 1)	Offer detailed user guides and tutorials.
 2)	Design a simple and intuitive user interface, considering the specific needs of seniors.
+
+## Ethical Disclaimer Canvas
+![image](https://github.com/UQdeco3500/YoYo/assets/101916156/ec8e42c5-9cb1-49d2-8dcf-036c43eab183)
+
