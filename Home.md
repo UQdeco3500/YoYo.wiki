@@ -86,4 +86,5 @@ It would be better if I could have an online consultation with doctors regarding
 ![1521696987500_ pic](https://github.com/UQdeco3500/YoYo/assets/143476526/e7ed42bc-4d08-4659-aa70-30078e5aa3ec)
 ![1531696987510_ pic](https://github.com/UQdeco3500/YoYo/assets/143476526/e31ff593-9a3f-420b-b36b-7409a6ce8301)
 
-
+# Ethical Considerations
+![image](https://github.com/UQdeco3500/YoYo/assets/101916156/68850549-0e45-4912-849d-c54633e266a3)
