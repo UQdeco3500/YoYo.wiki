@@ -29,6 +29,39 @@ sen's ten
  design principles to ensure that user experience is the center.
 ## (5) Release and subsequent improvements:
 After the application was released, we did not stop there, but continued to further improve the Midcare application based on user feedback and self-reflection.
+
+# Divide the work 
+
+* hao sun
+1. Code implementation of iwatch interface
+2. Drawing the community prototype
+3. Observation of middle-aged people during menopause (parents of team members)
+4. Preliminary Functional Conception of Midcare Software
+5. Interview with a Ph.D. in Biology (regarding motor recording function)
+
+* ziyi zhang
+1. Drawing of home page prototye
+2. User testing (in terms of health advice and health information collection)
+3. Code Implementation of Midcare Mobile Phone interface
+
+* jiyao qiu
+1. Drawing of the iwatch interface
+2. User testing (in terms of posting and commenting on posts)
+3. Improvements in the functional design of Midcare software (added posting and comment functions)
+4. Drawing of prototypes for post and comment pages
+
+* yu liang
+1. Drawing of project poster
+2. Drawing of low simulation diagrams for project software
+3. Draw the prototype of the main functions (heartbeat, sleep, blood oxygen, step count interface)
+4. Interviews with middle-aged and elderly people in Brisbane (regarding possible menopausal symptoms)
+5. User testing (regarding community and activity functions)
+
+* lifu zhan
+1. Brainstorming: Generating the Idea of Recommending Nearby Running Routes and Senior Activity Center
+2. Background Research: Literature Review and Interviews for Theoretical and pratical Support
+3. Project Summation and Contribution to Journal Writing
+
 # Reference
 [1]Nielsen, J. (1994, April 24). 10 usability heuristics for user interface design [Updated November 15, 2020]. Nielsen Norman Group. https://www.nngroup.com/articles/ten-usability-heuristics/
 
