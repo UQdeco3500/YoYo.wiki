@@ -53,7 +53,7 @@ After the application was released, we did not stop there, but continued to furt
 2. User testing (in terms of posting and commenting on posts)
 3. Improvements in the functional design of Midcare software (added posting and comment functions)
 4. Drawing of prototypes for post and comment pages
-5. presentation producer
+5. presentation and powerpoint slides producer
 
 * yu liang
 1. Drawing of project poster
