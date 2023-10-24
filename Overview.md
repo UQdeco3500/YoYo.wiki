@@ -42,7 +42,10 @@ After the application was released, we did not stop there, but continued to furt
 * ziyi zhang
 1. Drawing of home page prototye
 2. User testing (in terms of health advice and health information collection)
-3. Code Implementation of Midcare Mobile Phone interface
+3. Code Implementation of blood pressure interface
+4. Code Implementation of sleep interface
+5. Code Implementation of step interface
+6. Code Implementation of heart rate interface
 
 * jiyao qiu
 1. Drawing of the iwatch interface
