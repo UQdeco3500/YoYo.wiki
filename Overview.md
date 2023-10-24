@@ -1,1 +1,31 @@
-# overview
+#Problem/Opportunity Space:
+With the stable development of the social economy, we have discovered a significant trend: more and more menopausal people are paying close attention to their health status. This specific group, due to experiencing physiological and psychological changes, often feels like they are in a sub healthy state and have urgent and special needs for health management. However, most health applications on the market do not provide customized services for them, especially in the management of menopausal symptoms and targeted mutual support, there is a clear service gap.
+# Our solution:
+In response to this opportunity, we have developed a health application specifically designed for menopause and middle-aged and elderly people. The core function of this application is to monitor various health data (such as blood pressure, heart rate, steps, etc.), while allowing users to share their symptoms and health habits, thereby building a support network to help other users solve similar health problems. Furthermore, the application also provides an interactive map function, which allows users to find people with similar symptoms and communicate and support within the community. By doing so, our application not only addresses the needs of health monitoring, but also promotes experience based mutual assistance and community building, effectively filling the gaps in the existing market.
+
+# Process
+During the production and refinement of the project, we went through a detailed and multi-stage design and iteration process. Here is an explanation of the steps we took from identifying the problem space to finally implementing the solution:
+## (1) Identify problems and opportunities:
+Through literature research and surveys, we grasped the key trends in the current market, that is, the menopausal and middle-aged and elderly people are paying more attention to their own health and the demand for specific health management applications is increasing. We noticed that although this group has special needs that are different from those of ordinary adults, there is a lack of services specifically designed for them on the market.
+## (2) Brainstorm and conceive solutions:
+Next, we organized a number of remote or in-person meetings to stimulate our ideas and creativity and discuss feasible project plans. One of the main challenges is how to design an application platform that can not only meet the practical needs of this special group, but also encourage mutual assistance and community participation among users.
+## (3) Prototype design and iteration:
+Based on the initial ideas, we started designing a high-fidelity prototype of the application (the design tool was figma). In the initial stage of the project, we designed the health information page, health information entry page, and interactive map page.
+![Snipaste_2023-10-24_17-33-02](https://github.com/UQdeco3500/YoYo/assets/130886785/28ff913c-ec13-43b7-ae48-3d5913a73187)
+However, after subsequent user surveys and interviews, we re-confirmed the page style and basic functions, updated and iterated the prototype diagram, and expanded the Apple Watch function.
+![Snipaste_2023-10-24_17-33-24](https://github.com/UQdeco3500/YoYo/assets/130886785/139c7019-a272-44c3-8dac-92cd970b3043)
+The final prototype includes mobile phone interface and apple watch interface. The prototype map involves many contents and functions, including personal homepage, health information, interactive map, health data monitoring, daily step count, exercise route recommendation, exercise plan sharing, etc. Each high-fidelity prototype image has a unified style. Based on the results of user testing, we added the "online consultation" function to the prototype diagram.
+![Snipaste_2023-10-24_17-33-44](https://github.com/UQdeco3500/YoYo/assets/130886785/99d701cc-f76f-4016-8f15-87812842bd9c)
+![Snipaste_2023-10-24_17-33-39](https://github.com/UQdeco3500/YoYo/assets/130886785/b02d31d6-abc0-4605-8c9c-887b1663991b)
+## (4) Development implementation and product iteration:
+After prototyping and user testing were completed, we began the formal development phase of the application. At this stage, we did not strictly follow the design of the prototype diagram, but made appropriate adjustments based on the characteristics of the mobile application and the actual situation of code writing. This flexibility allows us to better optimize the application's performance and user interface, ensuring that the final product more effectively meets the specific needs of the target user group. Whether in the design and production process of prototypes or mobile applications, we follow Niel
+![Snipaste_2023-10-24_17-34-13](https://github.com/UQdeco3500/YoYo/assets/130886785/e482627c-ab4c-4f14-87bc-da8310ccf571)
+sen's ten
+![Snipaste_2023-10-24_17-34-21](https://github.com/UQdeco3500/YoYo/assets/130886785/c4f11300-f263-43ae-953a-8c106e8a61a9)
+ design principles to ensure that user experience is the center.
+## (5) Release and subsequent improvements:
+After the application was released, we did not stop there, but continued to further improve the Midcare application based on user feedback and self-reflection.
+# Reference
+[1]Nielsen, J. (1994, April 24). 10 usability heuristics for user interface design [Updated November 15, 2020]. Nielsen Norman Group. https://www.nngroup.com/articles/ten-usability-heuristics/
+
+
