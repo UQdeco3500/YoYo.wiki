@@ -13,11 +13,14 @@ Next, we organized a number of remote or in-person meetings to stimulate our ide
 ## (3) Prototype design and iteration:
 Based on the initial ideas, we started designing a high-fidelity prototype of the application (the design tool was figma). In the initial stage of the project, we designed the health information page, health information entry page, and interactive map page.
 ![Snipaste_2023-10-24_17-33-02](https://github.com/UQdeco3500/YoYo/assets/130886785/28ff913c-ec13-43b7-ae48-3d5913a73187)
+
 However, after subsequent user surveys and interviews, we re-confirmed the page style and basic functions, updated and iterated the prototype diagram, and expanded the Apple Watch function.
 ![Snipaste_2023-10-24_17-33-24](https://github.com/UQdeco3500/YoYo/assets/130886785/139c7019-a272-44c3-8dac-92cd970b3043)
+
 The final prototype includes mobile phone interface and apple watch interface. The prototype map involves many contents and functions, including personal homepage, health information, interactive map, health data monitoring, daily step count, exercise route recommendation, exercise plan sharing, etc. Each high-fidelity prototype image has a unified style. Based on the results of user testing, we added the "online consultation" function to the prototype diagram.
 ![Snipaste_2023-10-24_17-33-44](https://github.com/UQdeco3500/YoYo/assets/130886785/99d701cc-f76f-4016-8f15-87812842bd9c)
 ![Snipaste_2023-10-24_17-33-39](https://github.com/UQdeco3500/YoYo/assets/130886785/b02d31d6-abc0-4605-8c9c-887b1663991b)
+
 ## (4) Development implementation and product iteration:
 After prototyping and user testing were completed, we began the formal development phase of the application. At this stage, we did not strictly follow the design of the prototype diagram, but made appropriate adjustments based on the characteristics of the mobile application and the actual situation of code writing. This flexibility allows us to better optimize the application's performance and user interface, ensuring that the final product more effectively meets the specific needs of the target user group. Whether in the design and production process of prototypes or mobile applications, we follow Niel
 ![Snipaste_2023-10-24_17-34-13](https://github.com/UQdeco3500/YoYo/assets/130886785/e482627c-ab4c-4f14-87bc-da8310ccf571)
