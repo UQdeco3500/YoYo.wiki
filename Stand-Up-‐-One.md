@@ -23,8 +23,9 @@ User interface initially conceived:
 
 ## Prototype
 
-## LowFidelity
-![Uploading low-fidelity-1.jpg…]()
+## LowFidelit
+![low-fidelity-1](https://github.com/UQdeco3500/YoYo/assets/130886785/d761b32a-705a-4ebc-9dfc-9fa0fd39c9b9)
+
 ![low-fidelity-2](https://github.com/UQdeco3500/YoYo/assets/130886785/3a0010a1-e943-4116-b7e9-8a6cc3918fd7)
 
 ![DECO3500-prototype](https://github.com/UQdeco3500/YoYo/assets/143578112/1f4dc071-c93f-4312-8001-225e25ffe572)
