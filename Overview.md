@@ -9,6 +9,7 @@ During the production and refinement of the project, we went through a detailed 
 Through literature research and surveys, we grasped the key trends in the current market, that is, the menopausal and middle-aged and elderly people are paying more attention to their own health and the demand for specific health management applications is increasing. We noticed that although this group has special needs that are different from those of ordinary adults, there is a lack of services specifically designed for them on the market.
 ## (2) Brainstorm and conceive solutions:
 Next, we organized a number of remote or in-person meetings to stimulate our ideas and creativity and discuss feasible project plans. One of the main challenges is how to design an application platform that can not only meet the practical needs of this special group, but also encourage mutual assistance and community participation among users.
+![low-fidelity-1](https://github.com/UQdeco3500/YoYo/assets/130886785/cef4fdff-7ce7-4818-aa49-730157c52c50)
 ## (3) Prototype design and iteration:
 Based on the initial ideas, we started designing a high-fidelity prototype of the application (the design tool was figma). In the initial stage of the project, we designed the health information page, health information entry page, and interactive map page.
 ![Snipaste_2023-10-24_17-33-02](https://github.com/UQdeco3500/YoYo/assets/130886785/28ff913c-ec13-43b7-ae48-3d5913a73187)
