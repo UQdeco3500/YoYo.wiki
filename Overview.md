@@ -38,6 +38,7 @@ After the application was released, we did not stop there, but continued to furt
 3. Observation of middle-aged people during menopause (parents of team members)
 4. Preliminary Functional Conception of Midcare Software
 5. Interview with a Ph.D. in Biology (regarding motor recording function)
+6. user testing(the bluetooth connection of the iwatch and the mobile function)
 
 * ziyi zhang
 1. Drawing of home page prototye
@@ -52,6 +53,7 @@ After the application was released, we did not stop there, but continued to furt
 2. User testing (in terms of posting and commenting on posts)
 3. Improvements in the functional design of Midcare software (added posting and comment functions)
 4. Drawing of prototypes for post and comment pages
+5. presentation producer
 
 * yu liang
 1. Drawing of project poster
