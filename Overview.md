@@ -1,5 +1,3 @@
-# Promotion Material:
-[Video](https://youtu.be/h2giJDfCX-U)
 # Problem/Opportunity Space:
 With the stable development of the social economy, we have discovered a significant trend: more and more menopausal people are paying close attention to their health status. This specific group, due to experiencing physiological and psychological changes, often feels like they are in a sub healthy state and have urgent and special needs for health management. However, most health applications on the market do not provide customized services for them, especially in the management of menopausal symptoms and targeted mutual support, there is a clear service gap.
 # Our solution:
@@ -71,6 +69,7 @@ After the application was released, we did not stop there, but continued to furt
 
 # Poster
 [MidCare-Poster](https://www.canva.com/design/DAFyOTOKJ3w/FRGhOiKDUtgT05hRvOkZWA/edit?utm_content=DAFyOTOKJ3w&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+[Video](https://youtu.be/h2giJDfCX-U)
 
 [Promotional materials](https://drive.google.com/drive/folders/19oCwpg72hacySrL8-_0JzQ6v7UV6F7e1?usp=sharing)
 
