@@ -70,6 +70,8 @@ After the application was released, we did not stop there, but continued to furt
 # Poster
 [MidCare-Poster](https://www.canva.com/design/DAFyOTOKJ3w/FRGhOiKDUtgT05hRvOkZWA/edit?utm_content=DAFyOTOKJ3w&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
+https://drive.google.com/drive/folders/19oCwpg72hacySrL8-_0JzQ6v7UV6F7e1?usp=drive_link
+
 # Reference
 [1]Nielsen, J. (1994, April 24). 10 usability heuristics for user interface design [Updated November 15, 2020]. Nielsen Norman Group. https://www.nngroup.com/articles/ten-usability-heuristics/
 
