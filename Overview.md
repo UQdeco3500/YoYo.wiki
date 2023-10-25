@@ -68,7 +68,7 @@ After the application was released, we did not stop there, but continued to furt
 3. Project Summation and Contribution to Journal Writing
 
 # Poster
-[MidCare-Poster](https://www.canva.com/design/DAFyOTOKJ3w/FRGhOiKDUtgT05hRvOkZWA/edit?utm_content=DAFyOTOKJ3w&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+[MidCare-Poster](https://www.canva.com/design/DAFyOTOKJ3w/FRGhOiKDUtgT05hRvOkZWA/edit?utm_content=DAFyOTOKJ3w&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)<br>
 [Video](https://youtu.be/h2giJDfCX-U)
 
 [Promotional materials](https://drive.google.com/drive/folders/19oCwpg72hacySrL8-_0JzQ6v7UV6F7e1?usp=sharing)
