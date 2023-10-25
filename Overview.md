@@ -67,7 +67,7 @@ After the application was released, we did not stop there, but continued to furt
 2. Background Research: Literature Review and Interviews for Theoretical and pratical Support
 3. Project Summation and Contribution to Journal Writing
 
-# Poster
+# Promotional materials
 [MidCare-Poster](https://www.canva.com/design/DAFyOTOKJ3w/FRGhOiKDUtgT05hRvOkZWA/edit?utm_content=DAFyOTOKJ3w&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)<br>
 [Video](https://youtu.be/h2giJDfCX-U)
 
