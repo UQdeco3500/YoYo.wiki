@@ -67,6 +67,9 @@ After the application was released, we did not stop there, but continued to furt
 2. Background Research: Literature Review and Interviews for Theoretical and pratical Support
 3. Project Summation and Contribution to Journal Writing
 
+# Poster
+[MidCare-Poster](https://www.canva.com/design/DAFyOTOKJ3w/FRGhOiKDUtgT05hRvOkZWA/edit?utm_content=DAFyOTOKJ3w&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+
 # Reference
 [1]Nielsen, J. (1994, April 24). 10 usability heuristics for user interface design [Updated November 15, 2020]. Nielsen Norman Group. https://www.nngroup.com/articles/ten-usability-heuristics/
 
