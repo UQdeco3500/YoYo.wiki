@@ -26,6 +26,8 @@ It would be better if I could have an online consultation with doctors regarding
 #### Sleep
 ![1441696987395_ pic](https://github.com/UQdeco3500/YoYo/assets/143476526/e253d1a1-1aba-444c-9858-eafc7ef69194)
 ![1451696987406_ pic](https://github.com/UQdeco3500/YoYo/assets/143476526/cf124003-39ca-41ce-811d-23007b62c248)
+#### Online and offline Activities
+![image](https://github.com/UQdeco3500/YoYo/assets/143476526/a84f08d3-1daa-42c5-b420-c8415f1a72cc)
 
 ### Interview
 #### Heart Rate
@@ -50,7 +52,7 @@ It would be better if I could have an online consultation with doctors regarding
 ![1511696987490_ pic](https://github.com/UQdeco3500/YoYo/assets/143476526/67e55021-7851-478f-8dea-461218b26924)
 ![1521696987500_ pic](https://github.com/UQdeco3500/YoYo/assets/143476526/e7ed42bc-4d08-4659-aa70-30078e5aa3ec)
 ![1531696987510_ pic](https://github.com/UQdeco3500/YoYo/assets/143476526/e31ff593-9a3f-420b-b36b-7409a6ce8301)
-![2011698118799_ pic](https://github.com/UQdeco3500/YoYo/assets/143476526/5c329d03-86e6-4909-be56-7dc82b306c42)
+#### Online and offline Activities
 ![2021698119121_ pic](https://github.com/UQdeco3500/YoYo/assets/143476526/090c0418-67d9-442d-a9fa-4536b010e32b)
 ![2031698119134_ pic](https://github.com/UQdeco3500/YoYo/assets/143476526/d541b681-51f1-4a3f-b5cd-d8cbb41c7214)
 ![2041698119155_ pic](https://github.com/UQdeco3500/YoYo/assets/143476526/8831db7b-7cea-41fa-a8f3-e7d9b3825811)
